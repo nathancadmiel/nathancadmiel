@@ -1,7 +1,50 @@
-## Natan Cadmiel | Estudante de Análise e Desenvolvimento de Sistemas | Brasil - BA - PT/EN
+## Natan Cadmiel | Brasil - BA - PT/EN
+
+`Software Development` · `Information Technology`
+
+Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal da Bahia (IFBA), atualmente no 6º semestre.
+
+Venho de uma trajetória profissional fora da área de TI e decidi migrar de carreira pelo meu interesse em tecnologia e desenvolvimento de software.
+
+Atualmente, estudo Java, Python, JavaScript, HTML, CSS, Spring Boot, Django, programação orientada a objetos e bancos de dados relacionais. Também venho desenvolvendo conhecimentos em padrões de projeto, sistemas distribuídos, Machine Learning e segurança da informação.
+
+Durante a graduação, participei de projetos envolvendo desenvolvimento de sistemas, levantamento de requisitos, documentação de software, prototipação de interfaces e desenvolvimento colaborativo.
+
+📍 Eunápolis, Bahia — Brasil  
+🌐 Português | Inglês em desenvolvimento  
 
 ---
 
-- 🏠 Moro em Eunápolis (Extremo Sul da Bahia) - BA - BR e tenho 26 anos
-- 💡 Sou apaixonado por tecnologia e por transformar ideias em soluções práticas. Venho de uma trajetória fora da área de TI, mas decidi migrar de carreira e hoje estudo Java, Python, POO, Spring Boot, HTML, CSS e JavaScript. No caminho, já participei de projetos de documentação de software, design de interfaces em Figma e desenvolvimento em squads acadêmicos. Ainda não estou empregado na área, mas estou evoluindo um pouco mais a cada dia.
-- 📖 Curso de Análise e Desenvolvimento de Sistemas - IFBA - 6° semestre (2024-2026)
+### Tecnologias e ferramentas
+
+**Linguagens e desenvolvimento**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,spring,django" />
+</p>
+
+**Banco de dados**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
+</p>
+
+**Ferramentas**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,eclipse" />
+</p>
+
+---
+
+### Áreas de estudo
+
+- Desenvolvimento de software
+- Programação orientada a objetos
+- Engenharia de software
+- Padrões de projeto
+- APIs REST e microsserviços
+- Sistemas distribuídos
+- Banco de dados
+- Segurança da informação
+- Machine Learning e análise de dados
