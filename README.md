@@ -32,7 +32,7 @@ Durante a graduação, participei de projetos envolvendo desenvolvimento de sist
 **Ferramentas**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,eclipse" />
+  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,eclipse,postman" />
 </p>
 
 ---
